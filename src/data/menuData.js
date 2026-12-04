@@ -2,31 +2,69 @@ export const MESS_INFO = {
   name: { en: 'A.N. MESS', ta: 'ஏ.என். மெஸ்' },
   tagline: { en: 'Authentic Home-Style Food', ta: 'சுவையான வீட்டு உணவு' },
   heroImage:
-    'https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=1400&q=80',
+    'https://commons.wikimedia.org/wiki/Special:FilePath/South_indian_meals_24.jpg?width=1200',
   phones: [
-    { display: '82202 02537', raw: '918220202537' },
-    { display: '90030 61869', raw: '919003061869' },
+    { label: { en: 'Primary', ta: 'முதன்மை' }, display: '82202 02537', raw: '918220202537' },
+    { label: { en: 'Alternate', ta: 'மாற்று எண்' }, display: '90030 61869', raw: '919003061869' },
   ],
   primaryWhatsapp: '918220202537',
 };
 
+export const HIGHLIGHTS = [
+  {
+    id: 'home',
+    title: { en: '100% Home Style', ta: 'வீட்டு முறை சமையல்' },
+    sub: { en: 'Light & wholesome', ta: 'ஆரோக்கியமான சுவை' },
+  },
+  {
+    id: 'fresh',
+    title: { en: 'Cooked Fresh', ta: 'தினமும் புதிதாக' },
+    sub: { en: 'Every single meal', ta: 'மூன்று வேளையும்' },
+  },
+  {
+    id: 'menu',
+    title: { en: '7-Day Variety', ta: '7 நாள் தனி மெனு' },
+    sub: { en: 'Veg & Non-Veg', ta: 'சைவம் & அசைவம்' },
+  },
+];
+
 export const UI_TEXT = {
   today: { en: 'Today', ta: 'இன்று' },
-  weeklyMenu: { en: 'Weekly Menu', ta: 'வாராந்திர உணவுப் பட்டியல்' },
-  upNext: { en: 'Up Next', ta: 'அடுத்த உணவு' },
+  dayView: { en: 'Day View', ta: 'தினசரி' },
+  fullWeek: { en: 'Full Week', ta: 'முழு வாரம்' },
+  all: { en: 'All', ta: 'அனைத்தும்' },
   veg: { en: 'Veg', ta: 'சைவம்' },
   nonVeg: { en: 'Non-Veg', ta: 'அசைவம்' },
+  upNext: { en: 'Up Next', ta: 'அடுத்த உணவு' },
   breakfast: { en: 'Breakfast', ta: 'காலை உணவு' },
   lunch: { en: 'Lunch', ta: 'மதிய உணவு' },
   dinner: { en: 'Dinner', ta: 'இரவு உணவு' },
-  freshDaily: { en: 'Freshly Prepared Daily', ta: 'தினமும் புதிதாக சமைக்கப்படுவது' },
+  freshDaily: { en: 'Fresh Home Food Daily', ta: 'தினமும் சுவையான வீட்டு உணவு' },
+  share: { en: 'Share', ta: 'பகிர்' },
+  copied: { en: 'Link Copied!', ta: 'இணைப்பு நகலெடுக்கப்பட்டது!' },
+  skipMealCta: { en: 'Skip Meal', ta: 'உணவு ரத்து' },
+  noMatch: {
+    en: 'No meals match this filter for the selected day.',
+    ta: 'இந்த நாளில் தேர்ந்தெடுத்த வகை உணவு இல்லை.',
+  },
   noticeTitle: { en: 'Kind Attention — Skip a Meal?', ta: 'கவனத்திற்கு — உணவு வேண்டாமா?' },
   noticeDesc: {
-    en: 'Kindly inform us in advance if you do not require food for a specific meal or period.',
-    ta: 'குறிப்பிட்ட வேளைக்கோ அல்லது நாட்களுக்கோ உணவு தேவையில்லை என்றால் முன்கூட்டியே தெரிவிக்கவும்.',
+    en: 'Inform us before the cutoff time if you do not need food for a meal or a specific period.',
+    ta: 'குறிப்பிட்ட வேளைக்கோ அல்லது நாட்களுக்கோ உணவு தேவையில்லை என்றால் நேரத்திற்கு முன் தெரிவிக்கவும்.',
   },
-  informWhatsapp: { en: 'Inform on WhatsApp', ta: 'WhatsApp-ல் தெரிவிக்க' },
-  callNow: { en: 'Call Mess', ta: 'அழைக்க' },
+  singleMealTab: { en: 'Single Meal', ta: 'ஒரு வேளை' },
+  periodTab: { en: 'Multiple Days', ta: 'பல நாட்கள்' },
+  yourName: { en: 'Your Name (Optional)', ta: 'உங்கள் பெயர் (விருப்பம்)' },
+  namePlaceholder: { en: 'e.g. Karthik / Room 204', ta: 'எ.கா. கார்த்திக்' },
+  fromDate: { en: 'From Date', ta: 'தொடங்கும் தேதி' },
+  toDate: { en: 'To Date', ta: 'முடியும் தேதி' },
+  openNow: { en: 'Open now', ta: 'நேரம் உள்ளது' },
+  cutoffPassed: { en: 'Today cutoff passed', ta: 'இன்று நேரம் முடிந்தது' },
+  forTomorrow: { en: 'For tomorrow', ta: 'நாளைக்கு' },
+  informWhatsapp: { en: 'Send on WhatsApp', ta: 'WhatsApp-ல் அனுப்பு' },
+  sendLeaveWhatsapp: { en: 'Send Leave Notice on WhatsApp', ta: 'விடுப்பு தகவலை WhatsApp-ல் அனுப்பு' },
+  callNow: { en: 'Call', ta: 'அழைக்க' },
+  chooseNumber: { en: 'Call A.N. Mess', ta: 'ஏ.என். மெஸ்ஸை அழைக்க' },
   whatsapp: { en: 'WhatsApp', ta: 'வாட்ஸ்அப்' },
   cooperate: { en: 'Kindly Co-operate • Thank you', ta: 'ஒத்துழைப்புக்கு நன்றி' },
 };
@@ -34,44 +72,70 @@ export const UI_TEXT = {
 export const CANCELLATION_RULES = [
   {
     id: 'breakfast',
+    cutoffHour: null,
     meal: { en: 'Breakfast', ta: 'காலை உணவு' },
     cutoff: { en: 'Inform before night', ta: 'முந்தைய இரவே தெரிவிக்கவும்' },
-    waMessage: {
-      en: 'Hello A.N. Mess, I will not need Breakfast tomorrow. Please note.',
-      ta: 'வணக்கம் ஏ.என். மெஸ், எனக்கு நாளை காலை உணவு தேவையில்லை. குறித்துக்கொள்ளவும்.',
+    waTemplate: {
+      en: (name) =>
+        `Hello A.N. Mess${name ? ` (from ${name})` : ''}, I will not need Breakfast tomorrow. Please note.`,
+      ta: (name) =>
+        `வணக்கம் ஏ.என். மெஸ்${name ? ` (${name})` : ''}, எனக்கு நாளை காலை உணவு தேவையில்லை. குறித்துக்கொள்ளவும்.`,
     },
   },
   {
     id: 'lunch',
+    cutoffHour: 11,
     meal: { en: 'Lunch', ta: 'மதிய உணவு' },
-    cutoff: { en: 'Inform before 11:00 AM', ta: 'காலை 11:00 மணிக்கு முன் தெரிவிக்கவும்' },
-    waMessage: {
-      en: 'Hello A.N. Mess, I will not need Lunch today. Please note.',
-      ta: 'வணக்கம் ஏ.என். மெஸ், எனக்கு இன்று மதிய உணவு தேவையில்லை. குறித்துக்கொள்ளவும்.',
+    cutoff: { en: 'Inform before 11:00 AM', ta: 'காலை 11:00 மணிக்கு முன்' },
+    waTemplate: {
+      en: (name) =>
+        `Hello A.N. Mess${name ? ` (from ${name})` : ''}, I will not need Lunch today. Please note.`,
+      ta: (name) =>
+        `வணக்கம் ஏ.என். மெஸ்${name ? ` (${name})` : ''}, எனக்கு இன்று மதிய உணவு தேவையில்லை. குறித்துக்கொள்ளவும்.`,
     },
   },
   {
     id: 'dinner',
+    cutoffHour: 17,
     meal: { en: 'Dinner', ta: 'இரவு உணவு' },
-    cutoff: { en: 'Inform before 5:00 PM', ta: 'மாலை 5:00 மணிக்கு முன் தெரிவிக்கவும்' },
-    waMessage: {
-      en: 'Hello A.N. Mess, I will not need Dinner today. Please note.',
-      ta: 'வணக்கம் ஏ.என். மெஸ், எனக்கு இன்று இரவு உணவு தேவையில்லை. குறித்துக்கொள்ளவும்.',
+    cutoff: { en: 'Inform before 5:00 PM', ta: 'மாலை 5:00 மணிக்கு முன்' },
+    waTemplate: {
+      en: (name) =>
+        `Hello A.N. Mess${name ? ` (from ${name})` : ''}, I will not need Dinner today. Please note.`,
+      ta: (name) =>
+        `வணக்கம் ஏ.என். மெஸ்${name ? ` (${name})` : ''}, எனக்கு இன்று இரவு உணவு தேவையில்லை. குறித்துக்கொள்ளவும்.`,
     },
   },
 ];
 
-// Reusable food photos (replace with your own files in /public/images/ anytime)
+// Authentic South Indian dish photos from Wikimedia Commons
 const PHOTOS = {
-  idly: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=800&q=80',
-  dosa: 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=80',
-  meals: 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=80',
-  chapati: 'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80',
-  noodles: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=800&q=80',
-  poori: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80',
-  nonVeg: 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80',
-  rice: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80',
-  pongal: 'https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=800&q=80',
+  idiyappam:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Thengapaal_Idiyappam.jpg?width=800',
+  meals:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/South_indian_meals_24.jpg?width=800',
+  idly:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Idli_with_sambar_and_chutney.jpg?width=800',
+  dosa:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Dosa_Sambar_Chutney.jpg?width=800',
+  semiya:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Semiya_Upma.jpg?width=800',
+  kitchidi:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Rava_Upma_(Suji_or_Semolina_Upma).JPG?width=800',
+  pongal:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Pongal_with_vadai.jpg?width=800',
+  poori:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Poori_Masala_Tamil_Nadu.jpg?width=800',
+  chapati:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Chapati_kuruma.jpg?width=800',
+  chicken:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/South_Indian_Chicken_curry.jpg?width=800',
+  varietyRice:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Lemon_rice.jpg?width=800',
+  vegRice:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Indian_Veg_Pulao.jpg?width=800',
+  noodles:
+    'https://commons.wikimedia.org/wiki/Special:FilePath/Veg_Hakka_Noodles.jpg?width=800',
 };
 
 export const WEEKLY_MENU = [
@@ -84,7 +148,7 @@ export const WEEKLY_MENU = [
         en: 'Idiyappam & Thengaipal (5)',
         ta: 'இடியாப்பம் & தேங்காய்ப்பால் (5)',
         isNonVeg: false,
-        image: PHOTOS.idly,
+        image: PHOTOS.idiyappam,
       },
       lunch: {
         en: 'Rice, Sambar, Poriyal, Rasam & Buttermilk',
@@ -96,7 +160,7 @@ export const WEEKLY_MENU = [
         en: 'Idly (4), Chicken Kuruma, Chutney',
         ta: 'இட்லி (4), சிக்கன் குருமா, சட்னி',
         isNonVeg: true,
-        image: PHOTOS.nonVeg,
+        image: PHOTOS.chicken,
       },
     },
   },
@@ -109,7 +173,7 @@ export const WEEKLY_MENU = [
         en: 'Semiya Upma & Chutney',
         ta: 'சேமியா உப்புமா & சட்னி',
         isNonVeg: false,
-        image: PHOTOS.pongal,
+        image: PHOTOS.semiya,
       },
       lunch: {
         en: 'Rice, Kara Kulambu, Koottu, Appalam, Rasam & Buttermilk',
@@ -140,7 +204,7 @@ export const WEEKLY_MENU = [
         en: 'Variety Rice, Poriyal, Appalam, Pickle',
         ta: 'கலவை சாதம், பொரியல், அப்பளம், ஊறுகாய்',
         isNonVeg: false,
-        image: PHOTOS.rice,
+        image: PHOTOS.varietyRice,
       },
       dinner: {
         en: 'Dosai (4), Sambar, Chutney',
@@ -184,7 +248,7 @@ export const WEEKLY_MENU = [
         en: 'Ravai Kitchidi, Chutney',
         ta: 'ரவை கிச்சடி, சட்னி',
         isNonVeg: false,
-        image: PHOTOS.pongal,
+        image: PHOTOS.kitchidi,
       },
       lunch: {
         en: 'Rice, Sambar, Poriyal, Rasam & Buttermilk',
@@ -221,7 +285,7 @@ export const WEEKLY_MENU = [
         en: 'Veg. Rice, Raitha',
         ta: 'வெஜ் சாதம், ரைத்தா',
         isNonVeg: false,
-        image: PHOTOS.rice,
+        image: PHOTOS.vegRice,
       },
     },
   },
@@ -240,7 +304,7 @@ export const WEEKLY_MENU = [
         en: 'Non-Veg Special',
         ta: 'அசைவ உணவு (Non-Veg)',
         isNonVeg: true,
-        image: PHOTOS.nonVeg,
+        image: PHOTOS.chicken,
       },
       dinner: {
         en: 'Dosa, Peanut Chutney',
