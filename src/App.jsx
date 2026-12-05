@@ -51,7 +51,7 @@ function splitDishes(text) {
 function VegBadge({ isNonVeg, label, compact = false }) {
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full font-bold ${
+      className={`inline-flex shrink-0 items-center gap-1.5 rounded-full font-bold ${
         compact
           ? 'bg-stone-100 px-2 py-0.5 text-[10px] text-stone-700'
           : 'bg-white/95 px-2.5 py-1 text-[11px] text-stone-800 shadow-sm backdrop-blur-xs'
@@ -193,7 +193,7 @@ export default function App() {
 
   return (
     <div
-      className={`min-h-screen pb-28 md:pb-14 ${
+      className={`min-h-screen w-full overflow-x-clip pb-28 md:pb-14 ${
         lang === 'ta' ? 'font-tamil leading-relaxed' : ''
       }`}
     >
@@ -208,16 +208,17 @@ export default function App() {
 
         <div className="relative mx-auto max-w-5xl px-4 pb-12 pt-4 sm:pb-14 sm:pt-5">
           {/* Top Utility Row */}
-          <div className="flex items-center justify-between gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1 text-xs font-semibold text-emerald-100 backdrop-blur-md">
-              <Sparkles className="h-3.5 w-3.5 text-amber-300" />
-              {UI_TEXT.freshDaily[lang]}
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="inline-flex max-w-[180px] items-center gap-1.5 truncate rounded-full border border-white/15 bg-white/10 px-2.5 py-1 text-[11px] font-semibold text-emerald-100 backdrop-blur-md sm:max-w-none sm:px-3 sm:text-xs">
+              <Sparkles className="h-3.5 w-3.5 shrink-0 text-amber-300" />
+              <span className="truncate">{UI_TEXT.freshDaily[lang]}</span>
             </span>
 
-            <div className="flex items-center gap-2">
+            <div className="flex shrink-0 items-center gap-2">
               <button
                 onClick={handleShare}
-                className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/25 px-3 py-1.5 text-xs font-semibold text-white backdrop-blur-md transition hover:bg-white/20"
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/25 px-2.5 py-1.5 text-xs font-semibold text-white backdrop-blur-md transition hover:bg-white/20 sm:px-3"
+                aria-label={UI_TEXT.share[lang]}
               >
                 {copied ? (
                   <>
@@ -240,7 +241,7 @@ export default function App() {
               >
                 <button
                   onClick={() => setLang('en')}
-                  className={`rounded-full px-3 py-1 transition ${
+                  className={`rounded-full px-2.5 py-1 transition sm:px-3 ${
                     lang === 'en'
                       ? 'bg-white text-emerald-950 shadow-sm'
                       : 'text-white/80 hover:text-white'
@@ -250,7 +251,7 @@ export default function App() {
                 </button>
                 <button
                   onClick={() => setLang('ta')}
-                  className={`rounded-full px-3 py-1 transition ${
+                  className={`rounded-full px-2.5 py-1 transition sm:px-3 ${
                     lang === 'ta'
                       ? 'bg-white text-emerald-950 shadow-sm'
                       : 'text-white/80 hover:text-white'
@@ -304,13 +305,13 @@ export default function App() {
             return (
               <div
                 key={item.id}
-                className="flex flex-col items-center text-center sm:flex-row sm:items-center sm:gap-3 sm:text-left"
+                className="flex min-w-0 flex-col items-center text-center sm:flex-row sm:items-center sm:gap-3 sm:text-left"
               >
                 <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-emerald-700 sm:h-11 sm:w-11">
                   <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
                 </div>
-                <div className="mt-1.5 sm:mt-0">
-                  <p className="text-xs font-bold text-stone-900 sm:text-sm">
+                <div className="mt-1.5 min-w-0 sm:mt-0">
+                  <p className="text-[11px] font-bold leading-tight text-stone-900 sm:text-sm">
                     {item.title[lang]}
                   </p>
                   <p className="hidden text-xs text-stone-500 sm:block">
@@ -354,7 +355,7 @@ export default function App() {
             </div>
 
             {/* Veg / Non-Veg Filter Pills */}
-            <div className="inline-flex items-center gap-1.5 rounded-2xl border border-stone-200 bg-white p-1 shadow-2xs">
+            <div className="inline-flex items-center gap-1 rounded-2xl border border-stone-200 bg-white p-1 shadow-2xs">
               {[
                 { id: 'all', label: UI_TEXT.all[lang], dot: null },
                 { id: 'veg', label: UI_TEXT.veg[lang], dot: 'bg-emerald-600' },
@@ -454,7 +455,7 @@ export default function App() {
               ) : (
                 <div
                   key={`${activeDay.dayIndex}-${dietFilter}`}
-                  className="animate-fade-up grid gap-4 sm:grid-cols-3"
+                  className="animate-fade-up grid grid-cols-1 gap-4 sm:grid-cols-3"
                 >
                   {filteredDaySlots.map(({ key, icon: Icon, label }) => {
                     const meal = activeDay.meals[key];
@@ -465,7 +466,7 @@ export default function App() {
                     return (
                       <article
                         key={key}
-                        className={`group flex flex-col overflow-hidden rounded-3xl border bg-white transition duration-200 ${
+                        className={`group flex min-w-0 flex-col overflow-hidden rounded-3xl border bg-white transition duration-200 ${
                           isHighlighted
                             ? 'border-emerald-600 shadow-xl shadow-emerald-900/10 ring-1 ring-emerald-600'
                             : 'border-stone-200/90 shadow-xs hover:shadow-md'
@@ -519,7 +520,7 @@ export default function App() {
 
                         {/* Dish Title & Chips */}
                         <div className="flex flex-1 flex-col justify-between p-4">
-                          <p className="text-base font-bold text-stone-900">
+                          <p className="break-words text-base font-bold text-stone-900">
                             {meal[lang]}
                           </p>
 
@@ -542,9 +543,9 @@ export default function App() {
             </div>
           )}
 
-          {/* FULL WEEK VIEW */}
+          {/* FULL WEEK VIEW (Mobile-Responsive) */}
           {viewMode === 'week' && (
-            <div className="animate-fade-up grid gap-3 sm:grid-cols-2">
+            <div className="animate-fade-up grid grid-cols-1 gap-3 sm:grid-cols-2">
               {WEEKLY_MENU.map((day) => {
                 const visibleSlots = mealSlots.filter(({ key }) =>
                   matchesDiet(day.meals[key])
@@ -555,18 +556,18 @@ export default function App() {
                 return (
                   <div
                     key={day.dayIndex}
-                    className={`rounded-3xl border bg-white p-4 shadow-2xs ${
+                    className={`min-w-0 overflow-hidden rounded-3xl border bg-white p-4 shadow-2xs ${
                       isToday
                         ? 'border-emerald-600 ring-1 ring-emerald-600'
                         : 'border-stone-200/90'
                     }`}
                   >
-                    <div className="mb-3 flex items-center justify-between border-b border-stone-100 pb-2.5">
+                    <div className="mb-3 flex items-center justify-between gap-2 border-b border-stone-100 pb-2.5">
                       <h3 className="text-lg font-extrabold text-stone-900">
                         {day.full[lang]}
                       </h3>
                       {isToday && (
-                        <span className="rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-800">
+                        <span className="shrink-0 rounded-full bg-emerald-100 px-2.5 py-0.5 text-xs font-bold text-emerald-800">
                           {UI_TEXT.today[lang]}
                         </span>
                       )}
@@ -585,27 +586,29 @@ export default function App() {
                                 dayName: day.full[lang],
                               })
                             }
-                            className="flex cursor-pointer items-center gap-3 rounded-2xl p-1.5 transition hover:bg-stone-50"
+                            className="flex cursor-pointer items-start gap-3 rounded-2xl p-1.5 transition hover:bg-stone-50"
                           >
                             <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl">
                               <FoodImage src={meal.image} alt={meal[lang]} />
                             </div>
                             <div className="min-w-0 flex-1">
-                              <div className="flex items-center gap-1.5 text-[11px] font-bold uppercase text-stone-400">
-                                <Icon className="h-3.5 w-3.5 text-emerald-700" />
-                                {label}
+                              <div className="flex flex-wrap items-center justify-between gap-1">
+                                <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase text-stone-400">
+                                  <Icon className="h-3.5 w-3.5 text-emerald-700" />
+                                  {label}
+                                </span>
+                                {meal.isNonVeg && (
+                                  <VegBadge
+                                    isNonVeg
+                                    label={UI_TEXT.nonVeg[lang]}
+                                    compact
+                                  />
+                                )}
                               </div>
-                              <p className="truncate font-bold text-stone-800">
+                              <p className="mt-0.5 break-words font-bold leading-snug text-stone-800">
                                 {meal[lang]}
                               </p>
                             </div>
-                            {meal.isNonVeg && (
-                              <VegBadge
-                                isNonVeg
-                                label={UI_TEXT.nonVeg[lang]}
-                                compact
-                              />
-                            )}
                           </div>
                         );
                       })}
@@ -676,7 +679,7 @@ export default function App() {
           </div>
 
           {cancelTab === 'single' ? (
-            <div className="mt-4 grid gap-3 sm:grid-cols-3">
+            <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-3">
               {CANCELLATION_RULES.map((rule) => {
                 const isClosed =
                   rule.cutoffHour !== null && currentHour >= rule.cutoffHour;
@@ -730,7 +733,7 @@ export default function App() {
             </div>
           ) : (
             <div className="mt-4 rounded-2xl border border-amber-200/80 bg-white p-4 shadow-2xs">
-              <div className="grid gap-3 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div>
                   <label className="mb-1 block text-xs font-bold text-stone-600">
                     {UI_TEXT.fromDate[lang]}

@@ -36,4 +36,10 @@ body {
 
 .animate-fade-up {
   animation: fadeUp 0.28s ease-out both;
+}html,
+body {
+  background-color: #faf7f2;
+  color: #1c1917;
+  overflow-x: clip;
+  max-width: 100%;
 }
